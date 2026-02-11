@@ -1,26 +1,51 @@
-# Movie Ticket Booking System (C++)
+🍔 Zomato System Design (LLD - C++)
 
-A console-based Movie Ticket Booking System built using core Object-Oriented Programming (OOP) concepts in C++.
+This project is a simplified implementation of a food delivery system like Zomato using C++.
+It focuses on Object-Oriented Programming and Design Patterns.
 
-## Features
-- Abstract base classes
-- Inheritance and runtime polymorphism
-- Normal and Premium seat types with different pricing
-- Seat booking and cancellation
-- Ticket generation with unique IDs
-- User booking history
-- Exception handling
-- Clean Low-Level Design (LLD)
+🚀 Features
 
-## OOP Concepts Used
-- Abstraction
-- Inheritance
-- Polymorphism
-- Encapsulation
-- Composition
-- Separation of responsibilities
+Order Creation and Status Management
 
-## How to Run
-```bash
-g++ movie_booking.cpp -o movie
-./movie
+Multiple Payment Methods
+
+Delivery Partner Assignment
+
+Notification System
+
+🧠 Design Patterns Used
+
+Repository Pattern → Order storage
+
+Strategy Pattern → Payment methods
+
+Observer Pattern → Notifications
+
+📂 Project File
+
+zomato.cpp → Contains complete implementation
+
+⚙️ How to Run
+
+Compile:
+
+g++ zomato.cpp -o zomato.exe -std=c++17
+
+
+Run:
+
+zomato.exe
+
+🎯 Learning Goals
+
+Low Level Design
+
+OOP Concepts
+
+SOLID Principles
+
+System Design Basics
+
+👨‍💻 Author
+
+Learning project for practicing system design concepts.
